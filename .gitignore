@@ -1,0 +1,18 @@
+echo "# Flutter/Dart
+.DartTool/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.lock
+*.log
+flutter_*.png
+.dart_tool/
+.packages
+pubspec.lock
+" > .gitignore
